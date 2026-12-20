@@ -36,7 +36,7 @@ public class ProductDetailsPage {
 	@FindBy(xpath = "//div[@id='corePriceDisplay_desktop_feature_div']/descendant::span[@class='apex-basisprice-label']")
 	private WebElement assertProductPrice;
 	
-	@FindBy(xpath = "//h2[@id='averageCustomerReviewsAnchor']")
+	@FindBy(xpath = "//h2[@data-testid='ratings-histogram-title']")
 	private WebElement CustomerReview;
 	
 	@FindBy(xpath = "//div[@id='voyagerNorthstarATF']/div/h1")
