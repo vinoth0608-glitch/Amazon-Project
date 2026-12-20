@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="10" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Registration entry page verified successfully.]]>
+    </line>
+    <line>
+      <![CDATA[Login function verified sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Logout function verified sucessfullly]]>
+    </line>
+    <line>
+      <![CDATA[Invalid password function verify sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Search Function verified sucessfully!!]]>
+    </line>
+    <line>
+      <![CDATA[Filter functionality verified sucessfully!!]]>
+    </line>
+    <line>
+      <![CDATA[Product Price, Customer Review & Description verified sucessfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-02T21:50:11 IST" name="Suite" finished-at="2026-12-02T21:51:25 IST" duration-ms="73647">
+    <groups>
+    </groups>
+    <test started-at="2026-12-02T21:50:11 IST" name="Test" finished-at="2026-12-02T21:51:25 IST" duration-ms="73647">
+      <class name="pom_framework.Selenium_POM.Edit_Profile_info">
+        <test-method signature="user_profile()[pri:0, instance:pom_framework.Selenium_POM.Edit_Profile_info@6379eb]" started-at="2026-12-02T21:50:32 IST" name="user_profile" finished-at="2026-12-02T21:50:42 IST" duration-ms="10098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- user_profile -->
+      </class> <!-- pom_framework.Selenium_POM.Edit_Profile_info -->
+      <class name="pom_framework.Selenium_POM.Add_to_cart_From_ProductPage">
+        <test-method signature="cart()[pri:0, instance:pom_framework.Selenium_POM.Add_to_cart_From_ProductPage@5876a9af]" started-at="2026-12-02T21:51:07 IST" name="cart" finished-at="2026-12-02T21:51:12 IST" duration-ms="5037" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='addToCart_feature_div']/descendant::input[@id='add-to-cart-button']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7760379e40eaa4707a4b2c8006f2fa55, findElement {using=xpath, value=//div[@id='addToCart_feature_div']/descendant::input[@id='add-to-cart-button']}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 15212, ms:edgeOptions: {debuggerAddress: localhost:58217}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\vinot\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58217/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7760379e40eaa4707a4b2c8006f2fa55]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='addToCart_feature_div']/descendant::input[@id='add-to-cart-button']"}
+  (Session info: MicrosoftEdge=158.0.4370.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [7760379e40eaa4707a4b2c8006f2fa55, findElement {using=xpath, value=//div[@id='addToCart_feature_div']/descendant::input[@id='add-to-cart-button']}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.45, fedcm:accounts: true, goog:processID: 15212, ms:edgeOptions: {debuggerAddress: localhost:58217}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: C:\Users\vinot\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58217/devtoo..., se:cdpVersion: 158.0.4370.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7760379e40eaa4707a4b2c8006f2fa55
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:457)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:451)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
+at pom_framework.Selenium_POM.ProductDetailsPage.Add_to_cartbutton(ProductDetailsPage.java:96)
+at pom_framework.Selenium_POM.Add_to_cart_From_ProductPage.cart(Add_to_cart_From_ProductPage.java:15)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cart -->
+      </class> <!-- pom_framework.Selenium_POM.Add_to_cart_From_ProductPage -->
+      <class name="pom_framework.Selenium_POM.Tc2_login_to_Amazon">
+        <test-method signature="withVlaidCred()[pri:0, instance:pom_framework.Selenium_POM.Tc2_login_to_Amazon@4cc451f2]" started-at="2026-12-02T21:50:24 IST" name="withVlaidCred" finished-at="2026-12-02T21:50:32 IST" duration-ms="7616" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login function verified sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withVlaidCred -->
+      </class> <!-- pom_framework.Selenium_POM.Tc2_login_to_Amazon -->
+      <class name="pom_framework.Selenium_POM.Search_Filter">
+        <test-method signature="search_filters()[pri:0, instance:pom_framework.Selenium_POM.Search_Filter@12468a38]" started-at="2026-12-02T21:50:55 IST" name="search_filters" finished-at="2026-12-02T21:51:01 IST" duration-ms="6136" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Filter functionality verified sucessfully!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- search_filters -->
+      </class> <!-- pom_framework.Selenium_POM.Search_Filter -->
+      <class name="pom_framework.Selenium_POM.Logout_of_Amazon">
+        <test-method signature="logout()[pri:0, instance:pom_framework.Selenium_POM.Logout_of_Amazon@294425a7]" started-at="2026-12-02T21:50:42 IST" name="logout" finished-at="2026-12-02T21:50:44 IST" duration-ms="2316" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Logout function verified sucessfullly]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- pom_framework.Selenium_POM.Logout_of_Amazon -->
+      <class name="pom_framework.Selenium_POM.Sort_by">
+        <test-method signature="sort_item()[pri:0, instance:pom_framework.Selenium_POM.Sort_by@59309333]" started-at="2026-12-02T21:51:07 IST" name="sort_item" finished-at="2026-12-02T21:51:07 IST" duration-ms="497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sort_item -->
+      </class> <!-- pom_framework.Selenium_POM.Sort_by -->
+      <class name="pom_framework.Selenium_POM.Product_Details">
+        <test-method signature="details()[pri:0, instance:pom_framework.Selenium_POM.Product_Details@1aa7ecca]" started-at="2026-12-02T21:51:01 IST" name="details" finished-at="2026-12-02T21:51:07 IST" duration-ms="5780" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Product Price, Customer Review & Description verified sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- details -->
+      </class> <!-- pom_framework.Selenium_POM.Product_Details -->
+      <class name="pom_framework.Selenium_POM.Tc3_Invalid_Credentials">
+        <test-method signature="invalid_user()[pri:0, instance:pom_framework.Selenium_POM.Tc3_Invalid_Credentials@67d48005]" started-at="2026-12-02T21:50:44 IST" name="invalid_user" finished-at="2026-12-02T21:50:50 IST" duration-ms="5721" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Invalid password function verify sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalid_user -->
+      </class> <!-- pom_framework.Selenium_POM.Tc3_Invalid_Credentials -->
+      <class name="pom_framework.Selenium_POM.Tc1_Registration">
+        <test-method is-config="true" signature="Launch(java.lang.String)[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@4fb61f4a]" started-at="2026-12-02T21:50:11 IST" name="Launch" finished-at="2026-12-02T21:50:19 IST" duration-ms="7636" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="create_newuser()[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@4fb61f4a]" started-at="2026-12-02T21:50:19 IST" name="create_newuser" finished-at="2026-12-02T21:50:24 IST" duration-ms="5149" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Registration entry page verified successfully.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- create_newuser -->
+      </class> <!-- pom_framework.Selenium_POM.Tc1_Registration -->
+      <class name="pom_framework.Selenium_POM.Updating_Cart_items">
+        <test-method signature="updatingcart()[pri:0, instance:pom_framework.Selenium_POM.Updating_Cart_items@7ec7ffd3]" started-at="2026-12-02T21:51:12 IST" name="updatingcart" finished-at="2026-12-02T21:51:25 IST" duration-ms="12626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatingcart -->
+      </class> <!-- pom_framework.Selenium_POM.Updating_Cart_items -->
+      <class name="pom_framework.Selenium_POM.Search_product">
+        <test-method signature="searching()[pri:0, instance:pom_framework.Selenium_POM.Search_product@9f116cc]" started-at="2026-12-02T21:50:50 IST" name="searching" finished-at="2026-12-02T21:50:55 IST" duration-ms="4824" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Search Function verified sucessfully!!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- searching -->
+      </class> <!-- pom_framework.Selenium_POM.Search_product -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="browser" value="Edge"/>
+    <classes>
+    <class name="pom_framework.Selenium_POM.Tc1_Registration"/>
+    <class name="pom_framework.Selenium_POM.Tc2_login_to_Amazon"/>
+    <class name="pom_framework.Selenium_POM.Edit_Profile_info"/>
+    <class name="pom_framework.Selenium_POM.Logout_of_Amazon"/>
+    <class name="pom_framework.Selenium_POM.Tc3_Invalid_Credentials"/>
+    <class name="pom_framework.Selenium_POM.Search_product"/>
+    <class name="pom_framework.Selenium_POM.Search_Filter"/>
+    <class name="pom_framework.Selenium_POM.Product_Details"/>
+    <class name="pom_framework.Selenium_POM.Sort_by"/>
+    <class name="pom_framework.Selenium_POM.Add_to_cart_From_ProductPage"/>
+    <class name="pom_framework.Selenium_POM.Updating_Cart_items"/>
+    <class name="pom_framework.Selenium_POM.Validating_Payment_process"/>
+    <class name="pom_framework.Selenium_POM.Payment_modes"/>
+    <class name="pom_framework.Selenium_POM.Coupon_Code"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
