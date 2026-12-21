@@ -22,33 +22,43 @@ public class Base_test  {
 	@BeforeTest
 	public void Launch(String select)
 	{
-		if(select.equals("Chrome"))
-		{
-			ChromeOptions options = new ChromeOptions();
-			options.addArguments("headless");
-			
-			driver = new ChromeDriver(options);
-			driver.get("https://www.amazon.in/");
-		}
-		
-		if(select.equals("Edge"))
-		{
-			EdgeOptions options = new EdgeOptions();
+		if (select.equalsIgnoreCase("Chrome")) {
 
-            // Jenkins headless configuration
-            options.addArguments("headless");
-            options.addArguments("--disable-gpu");
+            ChromeOptions options = new ChromeOptions();
+
+            options.addArguments("--headless=new");
             options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-gpu");
             options.addArguments("--disable-extensions");
             options.addArguments("--no-first-run");
-			
-			driver = new EdgeDriver(options);
-			driver.get("https://www.amazon.in/");
-		}
-		
-		wait = new WebDriverWait(driver, Duration.ofSeconds(25));
-		wait.until(ExpectedConditions.titleContains("Amazon"));
-	}
-	
 
+            driver = new ChromeDriver(options);
+        }
+
+        else if (select.equalsIgnoreCase("Edge")) {
+
+            EdgeOptions options = new EdgeOptions();
+
+            options.addArguments("--headless=new");
+            options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-gpu");
+            options.addArguments("--disable-extensions");
+            options.addArguments("--no-first-run");
+
+            driver = new EdgeDriver(options);
+        }
+
+        else {
+            throw new IllegalArgumentException("Invalid browser: " + select);
+        }
+
+        driver.get("https://www.amazon.in/");
+
+        wait = new WebDriverWait(driver, Duration.ofSeconds(25));
+
+        wait.until(ExpectedConditions.titleContains("Amazon"));
+
+        System.out.println("Browser launched successfully in headless mode");
+        System.out.println("Page title: " + driver.getTitle());
+    }
 }
