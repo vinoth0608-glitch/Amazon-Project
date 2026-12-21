@@ -20,9 +20,15 @@ public class Base_test  {
 	
 	@Parameters("browser")
 	@BeforeTest
-	public void Launch(String select)
-	{
-		if (select.equalsIgnoreCase("Chrome")) {
+	public void Launch(String select) {
+
+        System.out.println("========== JENKINS ENVIRONMENT ==========");
+        System.out.println("Windows User: " + System.getProperty("user.name"));
+        System.out.println("User Home: " + System.getProperty("user.home"));
+        System.out.println("Java Version: " + System.getProperty("java.version"));
+        System.out.println("========================================");
+
+        if (select.equalsIgnoreCase("Chrome")) {
 
             ChromeOptions options = new ChromeOptions();
 
@@ -35,23 +41,26 @@ public class Base_test  {
             driver = new ChromeDriver(options);
         }
 
-		else if (select.equalsIgnoreCase("Edge")) {
+        else if (select.equalsIgnoreCase("Edge")) {
 
-		    EdgeOptions options = new EdgeOptions();
+            EdgeOptions options = new EdgeOptions();
 
-		    options.addArguments("--headless");
-		    options.addArguments("--window-size=1920,1080");
-		    options.addArguments("--disable-extensions");
-		    options.addArguments("--no-first-run");
+            options.addArguments("--headless");
+            options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-extensions");
+            options.addArguments("--no-first-run");
 
-		    // Use a separate Edge profile for Jenkins
-		    options.addArguments("--user-data-dir=C:\\Jenkins\\EdgeProfile");
+            options.addArguments(
+                "--user-data-dir=C:\\Jenkins\\EdgeProfile"
+            );
 
-		    driver = new EdgeDriver(options);
-		}
+            driver = new EdgeDriver(options);
+        }
 
         else {
-            throw new IllegalArgumentException("Invalid browser: " + select);
+            throw new IllegalArgumentException(
+                "Invalid browser: " + select
+            );
         }
 
         driver.get("https://www.amazon.in/");
