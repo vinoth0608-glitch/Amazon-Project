@@ -15,6 +15,9 @@ public class Coupon_Code extends Base_test {
 		pp.EnterCouponCode();
 		
 		Assert.assertEquals(pp.Verify_CouponCode(driver), true, "Coupon Code not selected");
+		
+		pp.backtocart();
+		pp.Save_for_later();
 	}
 
 }

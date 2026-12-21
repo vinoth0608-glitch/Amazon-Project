@@ -60,6 +60,13 @@ public class PaymentPage {
 	@FindBy(xpath = "(//div[@class='a-box-inner']/div)[2]/descendant::input[@name='ppw-instrumentRowSelection'][2]")
 	private WebElement NetBanking_option;
 	
+	//Rest
+	@FindBy(xpath = "//div[@id='nav-tools']/a[@id='nav-cart']")
+	private WebElement back_to_cart;
+	
+	@FindBy(xpath = "//span[@data-feature-id='save-for-later']/span/input[@value='Save for later']")
+	private WebElement saveforlater;
+	
 	public PaymentPage(WebDriver driver)
 	{
 		this.driver = driver;
@@ -111,6 +118,16 @@ public class PaymentPage {
 	public void EnterCouponCode()
 	{
 		EnterCode.sendKeys("AUNNDOWER");
+	}
+	
+	public void backtocart()
+	{
+		back_to_cart.click();
+	}
+	
+	public void Save_for_later()
+	{
+		saveforlater.click();
 	}
 	
 	//Assertion Method
