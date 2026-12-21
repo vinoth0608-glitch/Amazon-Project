@@ -4,7 +4,9 @@ import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.BeforeTest;
@@ -22,16 +24,26 @@ public class Base_test  {
 	{
 		if(select.equals("Chrome"))
 		{
-			driver = new ChromeDriver();
+			ChromeOptions options = new ChromeOptions();
+			options.addArguments("headless");
+			
+			driver = new ChromeDriver(options);
 			driver.get("https://www.amazon.in/");
-			driver.manage().window().maximize();
 		}
 		
 		if(select.equals("Edge"))
 		{
-			driver = new EdgeDriver();
+			EdgeOptions options = new EdgeOptions();
+
+            // Jenkins headless configuration
+            options.addArguments("headless");
+            options.addArguments("--disable-gpu");
+            options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-extensions");
+            options.addArguments("--no-first-run");
+			
+			driver = new EdgeDriver(options);
 			driver.get("https://www.amazon.in/");
-			driver.manage().window().maximize();
 		}
 		
 		wait = new WebDriverWait(driver, Duration.ofSeconds(25));

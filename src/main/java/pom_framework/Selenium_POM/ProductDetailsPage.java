@@ -58,7 +58,7 @@ public class ProductDetailsPage {
 	public void productlistPage() throws InterruptedException
 	{
         Thread.sleep(2000);
-		productlist.get(3).click();
+		productlist.get(6).click();
 		
 		Set<String> ids = driver.getWindowHandles();
 		Iterator<String> wids =ids.iterator();

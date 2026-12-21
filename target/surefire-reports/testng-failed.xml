@@ -4,12 +4,36 @@
   <test thread-count="5" name="Test(failed)" verbose="0">
     <parameter name="browser" value="Edge"/>
     <classes>
-      <class name="pom_framework.Selenium_POM.Product_Details">
+      <class name="pom_framework.Selenium_POM.Validating_Payment_process">
         <methods>
-          <include name="details"/>
+          <include name="Launch"/>
+          <include name="PaymentProcess"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Validating_Payment_process -->
+      <class name="pom_framework.Selenium_POM.Add_to_cart_From_ProductPage">
+        <methods>
+          <include name="cart"/>
           <include name="Launch"/>
         </methods>
-      </class> <!-- pom_framework.Selenium_POM.Product_Details -->
+      </class> <!-- pom_framework.Selenium_POM.Add_to_cart_From_ProductPage -->
+      <class name="pom_framework.Selenium_POM.Updating_Cart_items">
+        <methods>
+          <include name="Launch"/>
+          <include name="updatingcart"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Updating_Cart_items -->
+      <class name="pom_framework.Selenium_POM.Payment_modes">
+        <methods>
+          <include name="Payment_options"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Payment_modes -->
+      <class name="pom_framework.Selenium_POM.Coupon_Code">
+        <methods>
+          <include name="Launch"/>
+          <include name="coupon"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Coupon_Code -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
