@@ -8,7 +8,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-import org.testng.Assert;
+
 
 public class SearchPage {
 	
@@ -56,15 +56,13 @@ public class SearchPage {
 	
 	public double VerifyProductPrice()
 	{
-		double min = 1200;
-		double max = 10000;
 		
 		wait.until(ExpectedConditions.visibilityOf(assertPrice));
 		String wholeprice =  assertPrice.getText();
 		wholeprice = wholeprice.replaceAll(",", "");
 		
 		double actualprice = Double.parseDouble(wholeprice);
-		Assert.assertTrue(actualprice>=min && actualprice <=max, "Product price is outside the selected range");
+		
 		return actualprice;
 	}
 }

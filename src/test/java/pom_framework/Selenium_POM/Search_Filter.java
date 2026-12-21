@@ -17,7 +17,16 @@ public class Search_Filter extends Base_test {
 		
 		sp.price();
 		double price = sp.VerifyProductPrice();
-		System.out.println(price);
+		
+		//price assertion
+		double min = 1200;
+		double max = 10000;
+		
+		Assert.assertTrue(
+	            price >= min && price <= max,
+	            "Product price is outside the selected range. Actual price: " + price);
+		
+		System.out.println("Priduct price is: " +price);
 		
 		Reporter.log("Filter functionality verified sucessfully!!");
 		
