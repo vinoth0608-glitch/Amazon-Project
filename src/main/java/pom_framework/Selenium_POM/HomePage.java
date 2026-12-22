@@ -35,7 +35,7 @@ public class HomePage {
     public HomePage(WebDriver driver) 
     {  
     	this.driver = driver; 
-    	this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+    	this.wait = new WebDriverWait(driver, Duration.ofSeconds(25));
         PageFactory.initElements(driver, this); 
     }
     
@@ -47,6 +47,7 @@ public class HomePage {
     
     public void sign_in()
     {
+    	wait.until(ExpectedConditions.elementToBeClickable(Sign_button));
     	Sign_button.click();
     }
 

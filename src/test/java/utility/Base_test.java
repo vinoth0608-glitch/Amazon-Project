@@ -50,11 +50,9 @@ public class Base_test  {
             options.addArguments("--disable-extensions");
             options.addArguments("--no-first-run");
 
-            options.addArguments(
-                "--user-data-dir=C:\\Jenkins\\EdgeProfile"
-            );
+            options.addArguments("--user-data-dir=C:\\Jenkins\\EdgeProfile");
 
-            driver = new EdgeDriver(options);
+            driver = new EdgeDriver();
         }
 
         else {
