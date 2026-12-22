@@ -15,7 +15,7 @@ public class SearchPage {
 	WebDriver driver;
 	WebDriverWait wait;
 	
-	@FindBy(xpath = "//div[@id='gender']//label")
+	@FindBy(xpath = "//a[@aria-label='Apply the filter Men to narrow results']")
 	WebElement select_category;
 	
 	@FindBy(xpath = "//li[@id='p_36/dynamic-picker-1']/descendant::span[2]")
@@ -37,7 +37,6 @@ public class SearchPage {
 	//Search_filter methods
 	public void category()
 	{
-		wait.until(ExpectedConditions.elementToBeClickable(select_category));
 		select_category.click();
 	}
 	
@@ -50,9 +49,9 @@ public class SearchPage {
 	//Assertion method for SearchItems
 	public String VerifyCategory(WebDriver driver)
 	{
-		wait.until(ExpectedConditions.visibilityOf(select_category));
-		String cat = driver.getTitle();
-		return cat;
+	    wait.until(ExpectedConditions.titleContains("Shoe - Men"));
+
+	    return driver.getTitle();
 	}
 	
 	public double VerifyProductPrice()
