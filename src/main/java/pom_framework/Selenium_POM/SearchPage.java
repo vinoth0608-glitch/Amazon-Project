@@ -15,7 +15,7 @@ public class SearchPage {
 	WebDriver driver;
 	WebDriverWait wait;
 	
-	@FindBy(xpath = "//div[@id='gender']/descendant::i")
+	@FindBy(xpath = "//div[@id='gender']//a")
 	WebElement select_category;
 	
 	@FindBy(xpath = "//li[@id='p_36/dynamic-picker-1']/descendant::span[2]")
