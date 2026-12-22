@@ -29,7 +29,7 @@ public class SearchPage {
 	public SearchPage(WebDriver driver)
 	{
 		this.driver = driver;
-		this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+		this.wait = new WebDriverWait(driver, Duration.ofSeconds(25));
 		PageFactory.initElements(driver, this);
 	}
 
@@ -37,6 +37,7 @@ public class SearchPage {
 	//Search_filter methods
 	public void category()
 	{
+		wait.until(ExpectedConditions.elementToBeClickable(select_category));
 		select_category.click();
 	}
 	
