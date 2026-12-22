@@ -14,7 +14,7 @@ public class RegistrationPage {
 	WebDriver driver;
 	WebDriverWait wait;
 	
-	@FindBy(linkText = ("Start here."))
+	@FindBy(xpath = "//a[@class= 'nav-a']")
 	private WebElement newuser;
 	
 	@FindBy(xpath = "//input[@id='ap_email_login']")
@@ -71,6 +71,7 @@ public class RegistrationPage {
 	//Assertion method
 	public String VerifyCreateAccount()
 	{
+		wait.until(ExpectedConditions.visibilityOf(AssertText));
 		String text = AssertText.getText();
 		return text;
 	}
