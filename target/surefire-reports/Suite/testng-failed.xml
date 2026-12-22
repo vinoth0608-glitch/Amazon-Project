@@ -4,18 +4,90 @@
   <test thread-count="5" name="Test(failed)" verbose="0">
     <parameter name="browser" value="Edge"/>
     <classes>
+      <class name="pom_framework.Selenium_POM.Add_to_cart_From_ProductPage">
+        <methods>
+          <include name="cart"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Add_to_cart_From_ProductPage -->
+      <class name="pom_framework.Selenium_POM.Updating_Cart_items">
+        <methods>
+          <include name="Launch"/>
+          <include name="updatingcart"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Updating_Cart_items -->
       <class name="pom_framework.Selenium_POM.Payment_modes">
         <methods>
           <include name="Payment_options"/>
           <include name="Launch"/>
         </methods>
       </class> <!-- pom_framework.Selenium_POM.Payment_modes -->
+      <class name="pom_framework.Selenium_POM.Product_Details">
+        <methods>
+          <include name="details"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Product_Details -->
+      <class name="pom_framework.Selenium_POM.Tc3_Invalid_Credentials">
+        <methods>
+          <include name="invalid_user"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Tc3_Invalid_Credentials -->
       <class name="pom_framework.Selenium_POM.Coupon_Code">
         <methods>
           <include name="Launch"/>
           <include name="coupon"/>
         </methods>
       </class> <!-- pom_framework.Selenium_POM.Coupon_Code -->
+      <class name="pom_framework.Selenium_POM.Tc2_login_to_Amazon">
+        <methods>
+          <include name="withVlaidCred"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Tc2_login_to_Amazon -->
+      <class name="pom_framework.Selenium_POM.Validating_Payment_process">
+        <methods>
+          <include name="Launch"/>
+          <include name="PaymentProcess"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Validating_Payment_process -->
+      <class name="pom_framework.Selenium_POM.Sort_by">
+        <methods>
+          <include name="sort_item"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Sort_by -->
+      <class name="pom_framework.Selenium_POM.Edit_Profile_info">
+        <methods>
+          <include name="Launch"/>
+          <include name="user_profile"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Edit_Profile_info -->
+      <class name="pom_framework.Selenium_POM.Tc1_Registration">
+        <methods>
+          <include name="create_newuser"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Tc1_Registration -->
+      <class name="pom_framework.Selenium_POM.Search_Filter">
+        <methods>
+          <include name="search_filters"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Search_Filter -->
+      <class name="pom_framework.Selenium_POM.Search_product">
+        <methods>
+          <include name="searching"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Search_product -->
+      <class name="pom_framework.Selenium_POM.Logout_of_Amazon">
+        <methods>
+          <include name="logout"/>
+          <include name="Launch"/>
+        </methods>
+      </class> <!-- pom_framework.Selenium_POM.Logout_of_Amazon -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

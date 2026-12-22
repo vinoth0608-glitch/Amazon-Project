@@ -1,11 +1,13 @@
 package utility;
 
-import org.openqa.selenium.Dimension;
+import java.time.Duration;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
@@ -19,12 +21,6 @@ public class Base_test  {
 	@Parameters("browser")
 	@BeforeTest
 	public void Launch(String select) {
-
-        System.out.println("========== JENKINS ENVIRONMENT ==========");
-        System.out.println("Windows User: " + System.getProperty("user.name"));
-        System.out.println("User Home: " + System.getProperty("user.home"));
-        System.out.println("Java Version: " + System.getProperty("java.version"));
-        System.out.println("========================================");
 
         if (select.equalsIgnoreCase("Chrome")) {
 
@@ -41,26 +37,31 @@ public class Base_test  {
 
         else if (select.equalsIgnoreCase("Edge")) {
 
-        	EdgeOptions options = new EdgeOptions();
+            EdgeOptions options = new EdgeOptions();
 
-        	options.addArguments("--headless=new");
+            options.addArguments("--headless");
+            options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-extensions");
+            options.addArguments("--no-first-run");
 
-        	// Set desktop browser resolution
-        	options.addArguments("--window-size=1920,1080");
+            options.addArguments("--user-data-dir=C:\\Jenkins\\EdgeProfile");
 
-        	// Avoid first-run prompts
-        	options.addArguments("--no-first-run");
-        	options.addArguments("--disable-notifications");
+            driver = new EdgeDriver(options);
+        }
 
-        	driver = new EdgeDriver(options);
+        else {
+            throw new IllegalArgumentException(
+                "Invalid browser: " + select
+            );
+        }
 
-        	// Explicitly set browser window size
-        	driver.manage().window().setSize(
-        	    new Dimension(1920, 1080)
-        	);
+        driver.get("https://www.amazon.in/");
 
-        	System.out.println("Browser window size: "
-        	    + driver.manage().window().getSize());
+        wait = new WebDriverWait(driver, Duration.ofSeconds(25));
+
+        wait.until(ExpectedConditions.titleContains("Amazon"));
+
+        System.out.println("Browser launched successfully in headless mode");
+        System.out.println("Page title: " + driver.getTitle());
     }
-}
 }
