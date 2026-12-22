@@ -1,7 +1,9 @@
 package pom_framework.Selenium_POM;
 
 import java.time.Duration;
+import java.util.List;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -37,8 +39,55 @@ public class SearchPage {
 	//Search_filter methods
 	public void category()
 	{
-		wait.until(ExpectedConditions.elementToBeClickable(select_category));
-		select_category.click();
+	    By categoryLocator = By.xpath(
+	        "//a[@aria-label='Apply the filter Men to narrow results']"
+	    );
+
+	    System.out.println("========== CATEGORY DEBUG ==========");
+
+	    System.out.println("Current URL: " + driver.getCurrentUrl());
+
+	    System.out.println("Current Title: " + driver.getTitle());
+
+	    List<WebElement> elements =
+	        driver.findElements(categoryLocator);
+
+	    System.out.println("Matching elements: " + elements.size());
+
+	    WebElement visibleCategory = null;
+
+	    for (WebElement element : elements)
+	    {
+	        System.out.println("Displayed: " + element.isDisplayed());
+	        System.out.println("Enabled: " + element.isEnabled());
+	        System.out.println("Size: " + element.getSize());
+
+	        if (element.isDisplayed() && element.isEnabled())
+	        {
+	            visibleCategory = element;
+	            break;
+	        }
+	    }
+
+	    if (visibleCategory == null)
+	    {
+	        throw new RuntimeException(
+	            "Men category not found or not visible in Jenkins"
+	        );
+	    }
+
+	    ((org.openqa.selenium.JavascriptExecutor) driver)
+	        .executeScript(
+	            "arguments[0].scrollIntoView({block:'center'});",
+	            visibleCategory
+	        );
+
+	    wait.until(ExpectedConditions
+	        .elementToBeClickable(visibleCategory));
+
+	    visibleCategory.click();
+
+	    System.out.println("Men category clicked successfully");
 	}
 	
 	public void price()
