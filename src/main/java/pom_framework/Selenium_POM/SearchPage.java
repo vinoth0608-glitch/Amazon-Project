@@ -4,6 +4,7 @@ import java.time.Duration;
 import java.util.List;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -39,6 +40,17 @@ public class SearchPage {
 	//Search_filter methods
 	public void category()
 	{
+		System.out.println("Browser size: "
+			    + driver.manage().window().getSize());
+
+			System.out.println("Viewport width: "
+			    + ((JavascriptExecutor) driver)
+			        .executeScript("return window.innerWidth"));
+
+			System.out.println("Viewport height: "
+			    + ((JavascriptExecutor) driver)
+			        .executeScript("return window.innerHeight"));
+		
 	    By categoryLocator = By.xpath(
 	        "//a[@aria-label='Apply the filter Men to narrow results']"
 	    );

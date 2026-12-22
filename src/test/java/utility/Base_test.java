@@ -1,13 +1,11 @@
 package utility;
 
-import java.time.Duration;
-
+import org.openqa.selenium.Dimension;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
-import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
@@ -43,31 +41,26 @@ public class Base_test  {
 
         else if (select.equalsIgnoreCase("Edge")) {
 
-            EdgeOptions options = new EdgeOptions();
+        	EdgeOptions options = new EdgeOptions();
 
-            options.addArguments("--headless=new");
-            options.addArguments("--window-size=1920,1080");
-            options.addArguments("--disable-extensions");
-            options.addArguments("--no-first-run");
+        	options.addArguments("--headless=new");
 
-            options.addArguments("--user-data-dir=C:\\Jenkins\\EdgeProfile");
+        	// Set desktop browser resolution
+        	options.addArguments("--window-size=1920,1080");
 
-            driver = new EdgeDriver();
-        }
+        	// Avoid first-run prompts
+        	options.addArguments("--no-first-run");
+        	options.addArguments("--disable-notifications");
 
-        else {
-            throw new IllegalArgumentException(
-                "Invalid browser: " + select
-            );
-        }
+        	driver = new EdgeDriver(options);
 
-        driver.get("https://www.amazon.in/");
+        	// Explicitly set browser window size
+        	driver.manage().window().setSize(
+        	    new Dimension(1920, 1080)
+        	);
 
-        wait = new WebDriverWait(driver, Duration.ofSeconds(25));
-
-        wait.until(ExpectedConditions.titleContains("Amazon"));
-
-        System.out.println("Browser launched successfully in headless mode");
-        System.out.println("Page title: " + driver.getTitle());
+        	System.out.println("Browser window size: "
+        	    + driver.manage().window().getSize());
     }
+}
 }
