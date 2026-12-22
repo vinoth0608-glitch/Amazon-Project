@@ -37,6 +37,7 @@ public class SearchPage {
 	//Search_filter methods
 	public void category()
 	{
+		wait.until(ExpectedConditions.elementToBeClickable(select_category));
 		select_category.click();
 	}
 	
