@@ -153,6 +153,7 @@ public class PaymentPage {
 	
 	public boolean Verify_UPI(WebDriver driver)
 	{
+		wait.until(ExpectedConditions.visibilityOf(UPI_option));
 		boolean selected1 = UPI_option.isSelected();
 		return selected1;
 	}
