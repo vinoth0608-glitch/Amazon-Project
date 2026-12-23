@@ -45,7 +45,7 @@ public class Base_test {
             
           
 
-            driver = new EdgeDriver();
+            driver = new EdgeDriver(options);
         }
 
         else {

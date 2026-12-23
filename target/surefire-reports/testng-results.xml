@@ -23,24 +23,24 @@
       <![CDATA[Product Price, Customer Review & Description verified sucessfully]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-12-23T21:35:27 IST" name="Suite" finished-at="2026-12-23T21:37:05 IST" duration-ms="98540">
+  <suite started-at="2026-12-23T21:46:10 IST" name="Suite" finished-at="2026-12-23T21:47:58 IST" duration-ms="107681">
     <groups>
     </groups>
-    <test started-at="2026-12-23T21:35:27 IST" name="Test" finished-at="2026-12-23T21:37:05 IST" duration-ms="98540">
+    <test started-at="2026-12-23T21:46:10 IST" name="Test" finished-at="2026-12-23T21:47:58 IST" duration-ms="107681">
       <class name="pom_framework.Selenium_POM.Edit_Profile_info">
-        <test-method signature="user_profile()[pri:0, instance:pom_framework.Selenium_POM.Edit_Profile_info@59d016c9]" started-at="2026-12-23T21:35:51 IST" name="user_profile" finished-at="2026-12-23T21:36:03 IST" duration-ms="12249" status="PASS">
+        <test-method signature="user_profile()[pri:0, instance:pom_framework.Selenium_POM.Edit_Profile_info@59d016c9]" started-at="2026-12-23T21:46:47 IST" name="user_profile" finished-at="2026-12-23T21:47:02 IST" duration-ms="14825" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- user_profile -->
       </class> <!-- pom_framework.Selenium_POM.Edit_Profile_info -->
       <class name="pom_framework.Selenium_POM.Coupon_Code">
-        <test-method signature="coupon()[pri:0, instance:pom_framework.Selenium_POM.Coupon_Code@4b14c583]" started-at="2026-12-23T21:37:03 IST" name="coupon" finished-at="2026-12-23T21:37:05 IST" duration-ms="2314" status="PASS">
+        <test-method signature="coupon()[pri:0, instance:pom_framework.Selenium_POM.Coupon_Code@4b14c583]" started-at="2026-12-23T21:47:55 IST" name="coupon" finished-at="2026-12-23T21:47:58 IST" duration-ms="2224" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- coupon -->
       </class> <!-- pom_framework.Selenium_POM.Coupon_Code -->
       <class name="pom_framework.Selenium_POM.Tc2_login_to_Amazon">
-        <test-method signature="withVlaidCred()[pri:0, instance:pom_framework.Selenium_POM.Tc2_login_to_Amazon@4b5a5ed1]" started-at="2026-12-23T21:35:42 IST" name="withVlaidCred" finished-at="2026-12-23T21:35:51 IST" duration-ms="9434" status="PASS">
+        <test-method signature="withVlaidCred()[pri:0, instance:pom_framework.Selenium_POM.Tc2_login_to_Amazon@4b5a5ed1]" started-at="2026-12-23T21:46:33 IST" name="withVlaidCred" finished-at="2026-12-23T21:46:47 IST" duration-ms="13888" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Login function verified sucessfully]]>
@@ -49,13 +49,13 @@
         </test-method> <!-- withVlaidCred -->
       </class> <!-- pom_framework.Selenium_POM.Tc2_login_to_Amazon -->
       <class name="pom_framework.Selenium_POM.Payment_modes">
-        <test-method signature="Payment_options()[pri:0, instance:pom_framework.Selenium_POM.Payment_modes@5c909414]" started-at="2026-12-23T21:37:02 IST" name="Payment_options" finished-at="2026-12-23T21:37:03 IST" duration-ms="767" status="PASS">
+        <test-method signature="Payment_options()[pri:0, instance:pom_framework.Selenium_POM.Payment_modes@5c909414]" started-at="2026-12-23T21:47:55 IST" name="Payment_options" finished-at="2026-12-23T21:47:55 IST" duration-ms="830" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Payment_options -->
       </class> <!-- pom_framework.Selenium_POM.Payment_modes -->
       <class name="pom_framework.Selenium_POM.Logout_of_Amazon">
-        <test-method signature="logout()[pri:0, instance:pom_framework.Selenium_POM.Logout_of_Amazon@3cc2931c]" started-at="2026-12-23T21:36:03 IST" name="logout" finished-at="2026-12-23T21:36:06 IST" duration-ms="2447" status="PASS">
+        <test-method signature="logout()[pri:0, instance:pom_framework.Selenium_POM.Logout_of_Amazon@3cc2931c]" started-at="2026-12-23T21:47:02 IST" name="logout" finished-at="2026-12-23T21:47:04 IST" duration-ms="2181" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logout function verified sucessfullly]]>
@@ -64,7 +64,7 @@
         </test-method> <!-- logout -->
       </class> <!-- pom_framework.Selenium_POM.Logout_of_Amazon -->
       <class name="pom_framework.Selenium_POM.Product_Details">
-        <test-method signature="details()[pri:0, instance:pom_framework.Selenium_POM.Product_Details@48aaecc3]" started-at="2026-12-23T21:36:25 IST" name="details" finished-at="2026-12-23T21:36:32 IST" duration-ms="7005" status="PASS">
+        <test-method signature="details()[pri:0, instance:pom_framework.Selenium_POM.Product_Details@48aaecc3]" started-at="2026-12-23T21:47:18 IST" name="details" finished-at="2026-12-23T21:47:25 IST" duration-ms="6496" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Product Price, Customer Review & Description verified sucessfully]]>
@@ -73,7 +73,7 @@
         </test-method> <!-- details -->
       </class> <!-- pom_framework.Selenium_POM.Product_Details -->
       <class name="pom_framework.Selenium_POM.Tc3_Invalid_Credentials">
-        <test-method signature="invalid_user()[pri:0, instance:pom_framework.Selenium_POM.Tc3_Invalid_Credentials@20d28811]" started-at="2026-12-23T21:36:06 IST" name="invalid_user" finished-at="2026-12-23T21:36:12 IST" duration-ms="5639" status="PASS">
+        <test-method signature="invalid_user()[pri:0, instance:pom_framework.Selenium_POM.Tc3_Invalid_Credentials@20d28811]" started-at="2026-12-23T21:47:04 IST" name="invalid_user" finished-at="2026-12-23T21:47:10 IST" duration-ms="5438" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Invalid password function verify sucessfully]]>
@@ -82,7 +82,7 @@
         </test-method> <!-- invalid_user -->
       </class> <!-- pom_framework.Selenium_POM.Tc3_Invalid_Credentials -->
       <class name="pom_framework.Selenium_POM.Tc1_Registration">
-        <test-method is-config="true" signature="Launch(java.lang.String)[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@96def03]" started-at="2026-12-23T21:35:27 IST" name="Launch" finished-at="2026-12-23T21:35:35 IST" duration-ms="8131" status="PASS">
+        <test-method is-config="true" signature="Launch(java.lang.String)[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@96def03]" started-at="2026-12-23T21:46:10 IST" name="Launch" finished-at="2026-12-23T21:46:26 IST" duration-ms="15613" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -93,7 +93,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Launch -->
-        <test-method signature="create_newuser()[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@96def03]" started-at="2026-12-23T21:35:35 IST" name="create_newuser" finished-at="2026-12-23T21:35:42 IST" duration-ms="6821" status="PASS">
+        <test-method signature="create_newuser()[pri:0, instance:pom_framework.Selenium_POM.Tc1_Registration@96def03]" started-at="2026-12-23T21:46:26 IST" name="create_newuser" finished-at="2026-12-23T21:46:33 IST" duration-ms="7664" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Registration entry page verified successfully.]]>
@@ -102,13 +102,13 @@
         </test-method> <!-- create_newuser -->
       </class> <!-- pom_framework.Selenium_POM.Tc1_Registration -->
       <class name="pom_framework.Selenium_POM.Updating_Cart_items">
-        <test-method signature="updatingcart()[pri:0, instance:pom_framework.Selenium_POM.Updating_Cart_items@5cee5251]" started-at="2026-12-23T21:36:41 IST" name="updatingcart" finished-at="2026-12-23T21:36:55 IST" duration-ms="13084" status="PASS">
+        <test-method signature="updatingcart()[pri:0, instance:pom_framework.Selenium_POM.Updating_Cart_items@5cee5251]" started-at="2026-12-23T21:47:34 IST" name="updatingcart" finished-at="2026-12-23T21:47:47 IST" duration-ms="13470" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updatingcart -->
       </class> <!-- pom_framework.Selenium_POM.Updating_Cart_items -->
       <class name="pom_framework.Selenium_POM.Search_product">
-        <test-method signature="searching()[pri:0, instance:pom_framework.Selenium_POM.Search_product@3967e60c]" started-at="2026-12-23T21:36:12 IST" name="searching" finished-at="2026-12-23T21:36:17 IST" duration-ms="5498" status="PASS">
+        <test-method signature="searching()[pri:0, instance:pom_framework.Selenium_POM.Search_product@3967e60c]" started-at="2026-12-23T21:47:10 IST" name="searching" finished-at="2026-12-23T21:47:13 IST" duration-ms="3568" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Search Function verified sucessfully!!]]>
@@ -117,13 +117,13 @@
         </test-method> <!-- searching -->
       </class> <!-- pom_framework.Selenium_POM.Search_product -->
       <class name="pom_framework.Selenium_POM.Add_to_cart_From_ProductPage">
-        <test-method signature="cart()[pri:0, instance:pom_framework.Selenium_POM.Add_to_cart_From_ProductPage@7adda9cc]" started-at="2026-12-23T21:36:33 IST" name="cart" finished-at="2026-12-23T21:36:41 IST" duration-ms="8369" status="PASS">
+        <test-method signature="cart()[pri:0, instance:pom_framework.Selenium_POM.Add_to_cart_From_ProductPage@7adda9cc]" started-at="2026-12-23T21:47:26 IST" name="cart" finished-at="2026-12-23T21:47:34 IST" duration-ms="8465" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- cart -->
       </class> <!-- pom_framework.Selenium_POM.Add_to_cart_From_ProductPage -->
       <class name="pom_framework.Selenium_POM.Search_Filter">
-        <test-method signature="search_filters()[pri:0, instance:pom_framework.Selenium_POM.Search_Filter@60d8c9b7]" started-at="2026-12-23T21:36:17 IST" name="search_filters" finished-at="2026-12-23T21:36:25 IST" duration-ms="8176" status="PASS">
+        <test-method signature="search_filters()[pri:0, instance:pom_framework.Selenium_POM.Search_Filter@60d8c9b7]" started-at="2026-12-23T21:47:13 IST" name="search_filters" finished-at="2026-12-23T21:47:18 IST" duration-ms="5239" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Filter functionality verified sucessfully!!]]>
@@ -132,13 +132,13 @@
         </test-method> <!-- search_filters -->
       </class> <!-- pom_framework.Selenium_POM.Search_Filter -->
       <class name="pom_framework.Selenium_POM.Validating_Payment_process">
-        <test-method signature="PaymentProcess()[pri:0, instance:pom_framework.Selenium_POM.Validating_Payment_process@433d61fb]" started-at="2026-12-23T21:36:55 IST" name="PaymentProcess" finished-at="2026-12-23T21:37:02 IST" duration-ms="7585" status="PASS">
+        <test-method signature="PaymentProcess()[pri:0, instance:pom_framework.Selenium_POM.Validating_Payment_process@433d61fb]" started-at="2026-12-23T21:47:47 IST" name="PaymentProcess" finished-at="2026-12-23T21:47:55 IST" duration-ms="7046" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- PaymentProcess -->
       </class> <!-- pom_framework.Selenium_POM.Validating_Payment_process -->
       <class name="pom_framework.Selenium_POM.Sort_by">
-        <test-method signature="sort_item()[pri:0, instance:pom_framework.Selenium_POM.Sort_by@7c0c77c7]" started-at="2026-12-23T21:36:32 IST" name="sort_item" finished-at="2026-12-23T21:36:33 IST" duration-ms="839" status="PASS">
+        <test-method signature="sort_item()[pri:0, instance:pom_framework.Selenium_POM.Sort_by@7c0c77c7]" started-at="2026-12-23T21:47:25 IST" name="sort_item" finished-at="2026-12-23T21:47:26 IST" duration-ms="652" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- sort_item -->
