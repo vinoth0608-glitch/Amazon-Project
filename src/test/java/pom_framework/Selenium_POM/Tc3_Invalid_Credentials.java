@@ -25,7 +25,4 @@ public class Tc3_Invalid_Credentials extends Base_test {
 		
 		Reporter.log("Invalid password function verify sucessfully");
 	}
-	
-	
-
 }
